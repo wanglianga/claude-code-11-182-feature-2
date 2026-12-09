@@ -176,6 +176,15 @@ export default function DispatcherPage() {
           <p>{t('dispatcher.subtitle')}</p>
         </div>
 
+        <a className="cross-entry-banner" href="#/cross" data-testid="open-cross-workbench">
+          <span className="cross-entry-icon" aria-hidden="true">🗺️</span>
+          <span className="cross-entry-text">
+            <span className="cross-entry-title">{t('dispatcher.crossEntry')}</span>
+            <span className="cross-entry-desc">{t('dispatcher.crossEntryDesc')}</span>
+          </span>
+          <span className="cross-entry-cta" aria-hidden="true">进入 →</span>
+        </a>
+
         <div className="stats-row" data-testid="dispatch-stats">
           <div className="stat-card"><div className="stat-num" data-testid="stat-confirmed">{counts.confirmed}</div><div className="stat-label">{t('status.confirmed')}</div></div>
           <div className="stat-card"><div className="stat-num" data-testid="stat-handed">{counts.handed_over}</div><div className="stat-label">{t('status.handed_over')}</div></div>

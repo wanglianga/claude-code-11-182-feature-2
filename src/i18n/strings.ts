@@ -156,6 +156,8 @@ const ZH = {
   'dispatcher.decisionReleased': '已放行',
   'dispatcher.decisionRejected': '已驳回',
   'dispatcher.releaseOk': '已放行，闸口 {gate}',
+  'dispatcher.crossEntry': '异站还车接收 · 实际转位（30 单）',
+  'dispatcher.crossEntryDesc': '处理 A 站调度的异站还车：打开 B 站位图核对真实占用，确认前取最新车位，完成转位并冻结原站可借。',
 
   'status.confirmed': '待站员交接',
   'status.handed_over': '待调度放行',
@@ -323,6 +325,8 @@ const AR: Record<StringKey, string> = {
   'dispatcher.decisionReleased': 'تم الإذن',
   'dispatcher.decisionRejected': 'مرفوض',
   'dispatcher.releaseOk': 'تم الإذن عبر البوابة {gate}',
+  'dispatcher.crossEntry': 'استلام الإرجاع عبر المحطات · النقل الفعلي (30 طلبًا)',
+  'dispatcher.crossEntryDesc': 'معالجة إرجاع عبر المحطات لمرسل A: تحقق من الإشغال الحقيقي لخريطة B، واجلب أحدث حالة قبل التأكيد، وأكمل النقل وجمّد قابلية الاستعارة في المحطة الأصلية.',
 
   'status.confirmed': 'بانتظار تسليم الموظف',
   'status.handed_over': 'بانتظار إذن المرسل',
